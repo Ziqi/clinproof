@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use clinproof in research, clinical-AI verification pipelines, or software benchmarks, please cite it as below."
+type: software
+title: "clinproof: Zero-Dependency Deterministic Clinical and Biomedical Consistency Verifier for Medical LLMs"
+version: 0.1.0
+date-released: "2026-12-27"
+license: Apache-2.0
+repository-code: "https://github.com/Ziqi/clinproof"
+url: "https://github.com/Ziqi/clinproof"
+authors:
+  - family-names: Xiao
+    given-names: Ziqi
+keywords:
+  - clinical-ai
+  - medical-llm
+  - deterministic-verification
+  - loinc
+  - ucum
+  - pharmacogenomics
+  - cpic
+  - alphamissense
+  - alphagenome
+  - txgemma
+abstract: >-
+  Zero-dependency Python (>=3.11) deterministic consistency verifier for clinical
+  and biomedical LLMs covering post-LLM numeric echo lock, exact Decimal LOINC/UCUM
+  unit conversion, censored inequality bounds, longitudinal trend locks, CPIC Level A
+  pharmacogenomics rules, AlphaMissense/AlphaGenome GRCh38 variant guards, and
+  pure-stdlib OpenSMILES/IC50/pIC50/ADMET verification.
