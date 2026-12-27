@@ -178,6 +178,7 @@ def build_parser() -> argparse.ArgumentParser:
         prog="clinproof",
         description="Verify clinical, genomic, and therapeutic claims in LLM outputs",
     )
+    parser.add_argument("-V", "--version", action="version", version=f"clinproof {__version__}")
     sub = parser.add_subparsers(dest="command")
 
     p_ver = sub.add_parser("verify", help="Verify LLM clinical/biomedical prose against structured ground truth")

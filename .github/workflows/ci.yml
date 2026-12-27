@@ -42,10 +42,11 @@ jobs:
 
       - name: Verify CLI works offline without third-party dependencies
         run: |
+          clinproof --version
           clinproof version
           clinproof convert --analyte 1558-6 --value 5.55 --from mmol/L --to mg/dL --quantize 0.1
 
-      - name: Run full test suite (83 tests)
+      - name: Run full test suite (84 tests)
         run: |
           python -m pip install "pytest>=8.0.0"
           pytest -q
