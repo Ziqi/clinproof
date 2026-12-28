@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "clinproof"
-version = "0.1.0"
-description = "Zero-dependency deterministic post-LLM clinical & biomedical verification engine: numeric echo lock, LOINC/UCUM Decimal units, censored inequalities, longitudinal trends, CPIC Level A PGx, AlphaMissense/AlphaGenome variant guard, and TxGemma SMILES/ADMET/IC50 guard."
+version = "0.2.0"
+description = "Zero-dependency deterministic post-LLM clinical & biomedical verification engine: numeric echo lock, LOINC/UCUM Decimal units, censored inequalities, left-censored kinetics, order/baseline gates, multi-model veto arbiter, CPIC Level A PGx, AlphaMissense/AlphaGenome variant guard, and TxGemma SMILES/ADMET/IC50 guard."
 readme = "README.md"
 license = "Apache-2.0"
 license-files = ["LICENSE"]

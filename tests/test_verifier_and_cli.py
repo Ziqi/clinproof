@@ -51,7 +51,8 @@ def test_zero_third_party_runtime_dependencies_in_pyproject() -> None:
     data = tomllib.loads(pyproject.read_text(encoding="utf-8"))
     assert data["project"]["name"] == "clinproof"
     assert data["project"]["dependencies"] == []
-    assert clinproof.__version__ == "0.1.0"
+    assert clinproof.__version__ == data["project"]["version"]
+    assert clinproof.__version__ == "0.2.0"
 
 
 def test_unified_verifier_catches_multi_operator_hallucinations() -> None:
@@ -194,7 +195,7 @@ def test_cli_convert_and_pgx_and_version(capsys: pytest.CaptureFixture[str]) -> 
 
     rc_ver = cli_main(["version"])
     assert rc_ver == 0
-    assert "clinproof 0.1.0" in capsys.readouterr().out
+    assert f"clinproof {clinproof.__version__}" in capsys.readouterr().out
 
     rc_var = cli_main(["variant", "--score", "0.92"])
     assert rc_var == 0

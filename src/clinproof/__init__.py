@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 from clinproof.censored_bounds import (
     compare_censored,
@@ -17,6 +17,24 @@ from clinproof.cpic_pgx import (
     normalize_drug_name,
     verify_pgx_safety,
 )
+from clinproof.evidence_arbiter import (
+    ARBITER_RECEIPT_SCHEMA,
+    DEFAULT_HARD_VETO_CODES,
+    ArbitrationConflict,
+    ArbitrationReceipt,
+    ArbitrationStatus,
+    EvidenceArbiter,
+    ModelEvaluation,
+    ModelProposal,
+    verify_arbitration_receipt,
+)
+from clinproof.left_censored_kinetics import (
+    KineticsPoint,
+    KineticsStatus,
+    LeftCensoredKineticsResult,
+    analyze_left_censored_kinetics,
+    verify_left_censored_kinetics,
+)
 from clinproof.loinc_units import (
     LOINC_SPECS,
     AnalyteUnitSpec,
@@ -28,6 +46,20 @@ from clinproof.loinc_units import (
     resolve_loinc,
 )
 from clinproof.numeric_echo import verify_numeric_echo
+from clinproof.order_gates import (
+    CORE_BASELINE_AXES,
+    BaselinePredicateSpec,
+    GateStatus,
+    GateType,
+    OrderGateSpec,
+    OrganBaseline6D,
+    PredicateEvalState,
+    ThresholdOp,
+    ThresholdPredicate,
+    evaluate_baseline_predicates,
+    evaluate_order_gates,
+    verify_order_and_baseline_gates,
+)
 from clinproof.trend_lock import compute_trend, verify_trend_lock
 from clinproof.txgemma_guard import (
     AdmetRecord,
@@ -113,4 +145,30 @@ __all__ = [
     "verify_txgemma_output",
     "ClinProofVerifier",
     "verify_clinical_output",
+    "KineticsPoint",
+    "KineticsStatus",
+    "LeftCensoredKineticsResult",
+    "analyze_left_censored_kinetics",
+    "verify_left_censored_kinetics",
+    "CORE_BASELINE_AXES",
+    "GateType",
+    "GateStatus",
+    "ThresholdOp",
+    "PredicateEvalState",
+    "OrganBaseline6D",
+    "ThresholdPredicate",
+    "BaselinePredicateSpec",
+    "OrderGateSpec",
+    "evaluate_order_gates",
+    "evaluate_baseline_predicates",
+    "verify_order_and_baseline_gates",
+    "ARBITER_RECEIPT_SCHEMA",
+    "DEFAULT_HARD_VETO_CODES",
+    "ArbitrationStatus",
+    "ModelProposal",
+    "ModelEvaluation",
+    "ArbitrationConflict",
+    "ArbitrationReceipt",
+    "EvidenceArbiter",
+    "verify_arbitration_receipt",
 ]
